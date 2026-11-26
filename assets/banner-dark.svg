@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Antigravity Dev Kit — Blueprint, Segurança Pré-Git e Pesquisa Autônoma">
+  <defs>
+    <clipPath id="cardClip">
+      <rect width="1200" height="320" rx="18"/>
+    </clipPath>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050507"/>
+      <stop offset="52%" stop-color="#090A10"/>
+      <stop offset="100%" stop-color="#06070B"/>
+    </linearGradient>
+    <linearGradient id="solarGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D83831"/>
+      <stop offset="52%" stop-color="#EC511A"/>
+      <stop offset="100%" stop-color="#FF6B00"/>
+    </linearGradient>
+    <linearGradient id="solarTextGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EE4D42"/>
+      <stop offset="50%" stop-color="#F76B2A"/>
+      <stop offset="100%" stop-color="#FF8B2E"/>
+    </linearGradient>
+    <radialGradient id="glowCrimson" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#D83831" stop-opacity="0.28"/>
+      <stop offset="60%" stop-color="#D83831" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#D83831" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowOrange" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FF6B00" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#FF6B00" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#FF6B00" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="techGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#FFFFFF" stroke-opacity="0.036" stroke-width="1"/>
+      <circle cx="0" cy="0" r="1" fill="#FFFFFF" fill-opacity="0.085"/>
+    </pattern>
+  </defs>
+  <style>
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.4; transform: scale(1.45); }
+    }
+    @keyframes orbitSpin {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+    @keyframes orbitSpinRev {
+      0% { transform: rotate(360deg); }
+      100% { transform: rotate(0deg); }
+    }
+    @keyframes haloBreath {
+      0%, 100% { opacity: 0.85; }
+      50% { opacity: 1; }
+    }
+    .pulse-ring { transform-box: fill-box; transform-origin: center; animation: pulseDot 2.6s ease-in-out infinite; }
+    .orbit-cw { transform-box: fill-box; transform-origin: center; animation: orbitSpin 28s linear infinite; }
+    .orbit-ccw { transform-box: fill-box; transform-origin: center; animation: orbitSpinRev 18s linear infinite; }
+    .halo-group { animation: haloBreath 5s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .pulse-ring, .orbit-cw, .orbit-ccw, .halo-group { animation: none; }
+    }
+  </style>
+  <g clip-path="url(#cardClip)">
+    <rect width="1200" height="320" fill="url(#bgGrad)"/>
+    <rect width="1200" height="320" fill="url(#techGrid)"/>
+    <g class="halo-group">
+      <circle cx="980" cy="160" r="220" fill="url(#glowCrimson)"/>
+      <circle cx="1040" cy="115" r="175" fill="url(#glowOrange)"/>
+    </g>
+    <rect x="64" y="0" width="230" height="3" rx="1.5" fill="url(#solarGrad)"/>
+    <line x1="782" y1="38" x2="782" y2="282" stroke="#FFFFFF" stroke-opacity="0.07" stroke-width="1" stroke-dasharray="3 5"/>
+
+    <!-- Left Content -->
+    <g transform="translate(64, 42)">
+      <rect width="318" height="28" rx="14" fill="#111218" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+      <circle cx="17" cy="14" r="6" fill="url(#solarGrad)" opacity="0.24" class="pulse-ring"/>
+      <circle cx="17" cy="14" r="3.4" fill="url(#solarGrad)"/>
+      <text x="31" y="18" fill="#D4D6E0" font-family="'JetBrains Mono','Cascadia Code','Fira Code',ui-monospace,monospace" font-size="11" font-weight="600" letter-spacing="1.2">GLOBAL &amp; LOCAL AGENT WORKFLOW KIT</text>
+    </g>
+
+    <text x="64" y="128" fill="#FAFAFA" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Inter',sans-serif" font-size="44" font-weight="800" letter-spacing="-1">Antigravity Dev Kit</text>
+
+    <rect x="64" y="152" width="28" height="3.5" rx="1.75" fill="url(#solarGrad)"/>
+    <text x="104" y="160" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Inter',sans-serif" font-size="18">
+      <tspan fill="url(#solarTextGrad)" font-weight="700">Rules + Skills + Segurança</tspan>
+      <tspan fill="#5C6070">  ·  </tspan>
+      <tspan fill="#D2D5E0" font-weight="500">VOT 3D, Fullstack, Agent Reach &amp; SkillSpector</tspan>
+    </text>
+
+    <text x="64" y="206" fill="#9CA3AF" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Inter',sans-serif" font-size="15">Padronização completa para iniciar projetos, pesquisar na web sem barreiras</text>
+    <text x="64" y="229" fill="#9CA3AF" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Inter',sans-serif" font-size="15">e auditar segurança antes de qualquer commit ou instalação externa.</text>
+
+    <!-- Bottom Pills -->
+    <g transform="translate(64, 256)" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="11" font-weight="600">
+      <rect width="128" height="28" rx="8" fill="#12131A" stroke="rgba(255,255,255,0.1)"/>
+      <text x="64" y="18" text-anchor="middle" fill="#E5E7EB">uv + Agent Reach</text>
+      <rect x="138" width="144" height="28" rx="8" fill="#12131A" stroke="rgba(255,255,255,0.1)"/>
+      <text x="210" y="18" text-anchor="middle" fill="#E5E7EB">NVIDIA SkillSpector</text>
+      <rect x="292" width="152" height="28" rx="8" fill="#12131A" stroke="rgba(255,255,255,0.1)"/>
+      <text x="368" y="18" text-anchor="middle" fill="#E5E7EB">VOT 3D / Motion Stack</text>
+      <rect x="454" width="132" height="28" rx="8" fill="#12131A" stroke="rgba(255,255,255,0.1)"/>
+      <text x="520" y="18" text-anchor="middle" fill="#E5E7EB">Global &amp; Local</text>
+    </g>
+
+    <!-- Right Animated Orbital Diagram -->
+    <g transform="translate(990, 160)">
+      <circle r="102" fill="none" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1" stroke-dasharray="5 5" class="orbit-cw"/>
+      <circle r="76" fill="none" stroke="url(#solarGrad)" stroke-opacity="0.55" stroke-width="1.4" stroke-dasharray="18 10 4 10" class="orbit-ccw"/>
+      <circle r="48" fill="#0E1018" stroke="rgba(255,255,255,0.14)" stroke-width="1.2"/>
+      <circle cx="0" cy="-102" r="4" fill="#FF6B00" class="orbit-cw"/>
+      <circle cx="76" cy="0" r="3.5" fill="#D83831" class="orbit-ccw"/>
+      <path d="M 0 -22 Q 4 -4 22 0 Q 4 4 0 22 Q -4 4 -22 0 Q -4 -4 0 -22 Z" fill="url(#solarGrad)"/>
+      <text x="0" y="128" text-anchor="middle" fill="#9CA3AF" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="11" letter-spacing="1.4">WORKFLOW · SECURITY · MOTION</text>
+    </g>
+  </g>
+</svg>
