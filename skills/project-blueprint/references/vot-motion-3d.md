@@ -72,3 +72,9 @@ Padrão técnico consolidado a partir do projeto **Vision Orbital Tech (VOT)** p
   - JS (Three.js / Canvas): checar `window.matchMedia('(prefers-reduced-motion: reduce)').matches` e renderizar um frame estático limpo sem iniciar o loop contínuo de `requestAnimationFrame`.
 - **Prevenção de regressões de layout:**
   - Usar `overflow-x: clip` nos containers de animação e priorizar `transform`/`opacity` em vez de animar `top`, `left`, `width` ou `height`.
+
+## 7. Camada Opcional de Efeitos Shader / HTML-in-Canvas (`canvas-ui`)
+
+- Quando o projeto precisar de efeitos de fluido, vidro, fogo, partículas sobre HTML real ou renderizadores de objetos 3D prontos (ex.: `Liquid`, `Glass`, `ChromeObject`, `Shatter`, `ForceField`), ative a skill **`canvas-ui`**.
+- Instale apenas os componentes desejados sob demanda dentro do projeto via registry `@canvas-ui` (`shadcn add @canvas-ui/<componente>-react` ou sufixo `-webgpu`), mantendo `components.json` configurado localmente para o servidor MCP `shadcn`.
+- Respeite a licença **MIT + Commons Clause** (uso livre em aplicações/sites finais; nunca redistribuir os componentes como kit ou template público).
